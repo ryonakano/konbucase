@@ -5,13 +5,14 @@
 # Artem <artem@molotov.work>, 2022.
 # Fill read-only add-on <noreply-addon-fill@weblate.org>, 2024.
 # Димко <Dymkovych@proton.me>, 2026.
+# Ihor Hordiichuk <ihor_ck@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: com.github.ryonakano.konbucase\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 17:15+0900\n"
-"PO-Revision-Date: 2026-12-15 20:51+0000\n"
-"Last-Translator: Димко <Dymkovych@proton.me>\n"
+"PO-Revision-Date: 2026-12-17 17:51+0000\n"
+"Last-Translator: Ihor Hordiichuk <ihor_ck@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/rosp/konbucase/"
 "uk/>\n"
 "Language: uk\n"
@@ -70,7 +71,7 @@ msgstr ""
 
 #: data/konbucase.metainfo.xml.in.in:26
 msgid "App window in the light mode"
-msgstr "Вікно застосунку у світловому режимі"
+msgstr "Вікно застосунку у світлому режимі"
 
 #: data/konbucase.metainfo.xml.in.in:31
 msgid "App window in the dark mode"
@@ -99,7 +100,7 @@ msgstr "Вихід"
 #. John Doe https://example.com
 #: src/kc-application.c:69
 msgid "translator-credits"
-msgstr "Ihor Hordiichuk"
+msgstr "<igor_ck@outlook.com> Ігор Гордійчук"
 
 #: src/kc-main-window.c:33
 msgid "Text copied!"
@@ -107,7 +108,7 @@ msgstr "Текст скопійовано!"
 
 #: src/kc-main-window.c:65
 msgid "S_ystem"
-msgstr "С_истемно"
+msgstr "Як у с_истемі"
 
 #: src/kc-main-window.c:66
 msgid "_Light"
